@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Anggi Saputra Edwarsa Siregar, software engineer at PT. Media Antar Nusa.">
+  <meta name="theme-color" content="#FF9BEA">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Anggi R Edwarsa">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+
+  <title>Anggi R Edwarsa</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- The engine and the fonts are downloaded from here -->
+  <link rel="preconnect" href="https://www.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!--
+    The top of the page, shown right away while the Flutter engine is still downloading. It has the same drawing and
+    the same sizes as DashboardPage and GrooveNamePainter, so keep them in sync.
+  -->
+  <style>
+    body {
+      margin: 0;
+      background: #ff9bea;
+    }
+
+    #splash {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      overflow: auto;
+      box-sizing: border-box;
+      padding: 24px;
+      background: #ff9bea;
+      color: #17174a;
+      font: 16px/1.5 Roboto, system-ui, sans-serif;
+      transition: opacity .2s;
+    }
+
+    #splash main {
+      position: relative;
+      max-width: 1120px;
+      margin: auto;
+    }
+
+    #splash h1 {
+      margin: 44px 0 0;
+      max-width: 920px;
+      font-size: 0;
+    }
+
+    #splash svg {
+      display: block;
+      width: 100%;
+    }
+
+    #splash p {
+      margin: 24px 0 16px;
+      font-size: 18px;
+    }
+
+    #splash nav {
+      display: flex;
+      flex-wrap: wrap;
+      column-gap: 24px;
+    }
+
+    #splash a {
+      padding: 10px 0;
+      color: inherit;
+      text-decoration-thickness: 2px;
+    }
+
+    #letters path {
+      stroke-dasharray: 1;
+      animation: play 1s ease-out;
+    }
+
+    @keyframes play {
+      from {
+        stroke-dashoffset: 1;
+      }
+    }
+
+    @media (min-width: 720px) {
+      #splash {
+        padding: 48px;
+      }
+
+      #splash h1 {
+        margin: 0;
+      }
+
+      /* Next to the descenders, which take the lowest 10% of the name's width */
+      #splash p {
+        --name: min(100vw - 96px, 920px);
+        box-sizing: border-box;
+        width: calc(var(--name) * .43);
+        min-height: calc(var(--name) * .1);
+        margin-top: calc(var(--name) * -.1);
+        font-size: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #letters path {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="splash">
+    <main>
+      <h1 aria-label="Anggi Saputra Edwarsa Siregar">
+        <svg viewBox="0 0 920 410" fill="none" aria-hidden="true">
+          <defs>
+            <g id="letters">
+              <path pathLength="1" d="M160 190a64 64 0 1 1-128 0a64 64 0 1 1 128 0z" />
+              <path pathLength="1" d="M160 94V286" />
+              <path pathLength="1" d="M246 94V286" />
+              <path pathLength="1" d="M246 190a64 64 0 0 1 128 0V286" />
+              <path pathLength="1" d="M588 190a64 64 0 1 1-128 0a64 64 0 1 1 128 0z" />
+              <path pathLength="1" d="M588 94V310a64 64 0 0 1-128 0" />
+              <path pathLength="1" d="M802 190a64 64 0 1 1-128 0a64 64 0 1 1 128 0z" />
+              <path pathLength="1" d="M802 94V310a64 64 0 0 1-128 0" />
+              <path pathLength="1" d="M888 94V286" />
+            </g>
+          </defs>
+          <use href="#letters" stroke="#17174a" stroke-width="64" />
+          <use href="#letters" stroke="#fff3fc" stroke-width="51" />
+          <use href="#letters" stroke="#f0264b" stroke-width="38" />
+          <use href="#letters" stroke="#17174a" stroke-width="25" />
+          <use href="#letters" stroke="#ff9bea" stroke-width="12" />
+          <circle cx="888" cy="40" r="32" fill="#17174a" />
+          <circle cx="888" cy="40" r="25.5" fill="#fff3fc" />
+          <circle cx="888" cy="40" r="19" fill="#f0264b" />
+          <circle cx="888" cy="40" r="12.5" fill="#17174a" />
+          <circle cx="888" cy="40" r="6" fill="#ff9bea" />
+        </svg>
+      </h1>
+      <p id="intro">Hi, I’m Anggi Saputra Edwarsa Siregar, a software engineer at PT. Media Antar Nusa. I love listening to music, I’m part of the Rihanna Navy, and I’m currently learning Flutter.</p>
+      <nav>
+        <a href="https://github.com/anggiedwarsa/">GitHub</a>
+        <a href="https://www.linkedin.com/in/anggiedwarsa/">LinkedIn</a>
+        <a href="https://www.instagram.com/anggiedwarsa/">Instagram</a>
+        <a href="https://www.twitter.com/anggiedwarsa/">X (Twitter)</a>
+        <a href="https://www.facebook.com/anggiedwarsa/">Facebook</a>
+      </nav>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var intros = {
+        id: 'Halo, aku Anggi Saputra Edwarsa Siregar, software engineer di PT. Media Antar Nusa. Aku suka mendengarkan musik, bagian dari Rihanna Navy, dan saat ini sedang belajar Flutter.',
+        zh: '你好，我是 Anggi Saputra Edwarsa Siregar，在 PT. Media Antar Nusa 担任软件工程师。我喜欢听音乐，是蕾哈娜的铁杆粉丝（Rihanna Navy），目前正在学习 Flutter。'
+      };
+      // Same choice as easy_localization: the saved language first, then the browser's.
+      var saved = null;
+      try {
+        saved = JSON.parse(localStorage.getItem('flutter.locale'));
+      } catch (e) { }
+      var language = (saved || navigator.language).slice(0, 2);
+      if (intros[language]) {
+        document.documentElement.lang = language;
+        document.getElementById('intro').textContent = intros[language];
+      }
+
+      window.addEventListener('flutter-first-frame', function () {
+        var splash = document.getElementById('splash');
+        splash.style.opacity = 0;
+        setTimeout(function () { splash.remove(); }, 200);
+      });
+    })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+
+</html>
